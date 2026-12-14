@@ -1,6 +1,6 @@
-# Saurabh Ingale — Independent Systems Studio
+# Saurabh Ingale — Chroma Digital Studio
 
-Build 5 is a high-contrast redline studio portfolio: paper-white canvas, black structural type, signal-red accents, acid-lime highlights, hard-edged project panels and a technical grid. It presents five real projects with direct links and clear maturity labels.
+Build 6 is a vivid editorial portfolio direction: electric cobalt, lavender and acid-lime accents, expressive serif display type, rounded modular project panels and a playful digital-studio identity. It presents five real projects with direct links and clear maturity labels.
 
 **Live:** https://saurabh-portfolio-beta-eight.vercel.app/
 **Repository:** https://github.com/saurabh224s/3d-website-
