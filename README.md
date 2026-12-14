@@ -1,14 +1,13 @@
-# Saurabh Ingale — Digital Playground
+# Saurabh Ingale — Kinetic
 
-Build 9 is a motion-led portfolio refresh inspired by the bold, immersive opening and art-directed motion of contemporary creative-tech sites. It is an original implementation, not a copy of the reference.
+Build 10 is a bright, kinetic editorial portfolio: warm paper tones, oversized display type, electric orange and blue accents, animated geometry and a pointer-responsive 3D centerpiece.
 
 ## Highlights
-- Full-screen typographic hero with an interactive, rotating glass-like 3D object
-- Animated ambient gradient background, drifting grid and canvas particle field
-- Pointer-responsive 3D object, orbiting geometry and floating forms
-- Moving project photography, animated overlays and hover zoom
-- Motion ticker, scroll reveals, mobile navigation and reduced-motion support
-- Responsive, static HTML/CSS/JS with no build step
+- Full-height editorial hero with interactive 3D-inspired sculptural object
+- Animated rings, morphing forms, ambient grid and canvas particle field
+- Image-led project panels with animated overlays and hover zoom
+- Scroll reveals, marquee, responsive navigation and reduced-motion support
+- Responsive static HTML/CSS/JS with no build step
 
 ## Run locally
 `python -m http.server 8000` then open http://localhost:8000.
@@ -20,4 +19,4 @@ Build 9 is a motion-led portfolio refresh inspired by the bold, immersive openin
 - [AgentOrchestration](https://github.com/saurabh224s/AgentOrchestration)
 - [DevConnect](https://github.com/saurabh224s/devconnect) — early planning stage / concept.
 
-All project links and maturity descriptions are preserved.
+All project destinations and maturity descriptions are preserved.
