@@ -1,15 +1,15 @@
-# Saurabh Ingale — Nightshift Systems
+# Saurabh Ingale — Motion Objects
 
-Build 7 is a dark, instrument-panel-inspired portfolio: deep evergreen surfaces, warm amber and mint accents, condensed display typography, subtle technical grids and tactile project panels. It presents five real projects with direct links and clear maturity labels.
+Build 8 is an immersive motion-led portfolio: a dark digital gallery with animated CSS 3D sculpture, orbital rings, moving project imagery, hover zoom, floating object studies and scroll reveals.
 
 **Live:** https://saurabh-portfolio-beta-eight.vercel.app/
 **Repository:** https://github.com/saurabh224s/3d-website-
 
 ## Features
-- Responsive layout and accessible mobile navigation
-- Five custom CSS project illustrations
-- Lightweight scroll reveals and capability ticker
-- Reduced-motion support and keyboard-friendly navigation
+- Responsive portfolio with five linked projects
+- Animated CSS 3D abstract sculpture and orbiting geometry
+- Moving photographic project panels with hover zoom and animated object overlays
+- Scroll reveals, responsive navigation and reduced-motion accessibility support
 - Static HTML, CSS and JavaScript; no build step or API keys
 
 ## Run locally
@@ -22,4 +22,4 @@ Build 7 is a dark, instrument-panel-inspired portfolio: deep evergreen surfaces,
 - [AgentOrchestration](https://github.com/saurabh224s/AgentOrchestration)
 - [DevConnect](https://github.com/saurabh224s/devconnect) — early planning stage; presented as a concept, not a finished product.
 
-Project descriptions and maturity are intentionally represented without inventing employment history or product status.
+Project descriptions and maturity labels are preserved without inventing employment history or product status.
