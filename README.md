@@ -1,6 +1,6 @@
-# Saurabh Ingale — Chroma Digital Studio
+# Saurabh Ingale — Nightshift Systems
 
-Build 6 is a vivid editorial portfolio direction: electric cobalt, lavender and acid-lime accents, expressive serif display type, rounded modular project panels and a playful digital-studio identity. It presents five real projects with direct links and clear maturity labels.
+Build 7 is a dark, instrument-panel-inspired portfolio: deep evergreen surfaces, warm amber and mint accents, condensed display typography, subtle technical grids and tactile project panels. It presents five real projects with direct links and clear maturity labels.
 
 **Live:** https://saurabh-portfolio-beta-eight.vercel.app/
 **Repository:** https://github.com/saurabh224s/3d-website-
