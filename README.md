@@ -1,14 +1,19 @@
-# Saurabh Ingale — Wavelength
+# Saurabh Ingale — Design & Engineering
 
-Build 10 is a cinematic digital-lab portfolio: a midnight interface, ultraviolet and icy-cyan light, signal-green highlights, technical framing and expressive typography.
+Build 11 recreates the visual language and interaction patterns of the supplied haoqi.design reference while retaining Saurabh's identity, original project descriptions and destination links.
 
-## Highlights
-- Deep midnight palette with ultraviolet, cyan and signal-green accents
-- Layered hero photography and interactive procedural Three.js sculpture
-- Technical instrument-style framing, live signal readout and kinetic project panels
-- Moving project imagery, hover light-sweeps, pointer response and scroll reveals
-- Responsive navigation and reduced-motion fallbacks
-- Static HTML/CSS/JS; Three.js loaded from CDN
+## Reference study
+The reference was reviewed through its published page, project links, and third-party design captures. The recreation follows the documented composition: a pale blue grid hero with glossy 3D-style lettering and small telemetry, concise systems-minded introduction, asymmetric project artwork, a dark radial statement section, and a pastel closing invitation. The live reference is heavily client-rendered, so exact source styles and original proprietary assets were not available to copy.
+
+## Features
+- Responsive three-column hero metadata, grid/crosshair system, glass-style 3D wordmark and animated stickers
+- Live local clock and pointer-coordinate readout
+- Functional light/dark theme toggle and optional synthesized ambient tone
+- Cursor light trail on fine pointers
+- Personal intro, principles and five original portfolio projects
+- Custom CSS-built project artwork; no random stock-photo thumbnails
+- Dark radial manifesto, pastel contact section, scroll reveals and responsive mobile navigation
+- Keyboard support, semantic sections and reduced-motion support
 
 ## Run locally
 `python -m http.server 8000` then open http://localhost:8000.
@@ -20,4 +25,7 @@ Build 10 is a cinematic digital-lab portfolio: a midnight interface, ultraviolet
 - [AgentOrchestration](https://github.com/saurabh224s/AgentOrchestration)
 - [DevConnect](https://github.com/saurabh224s/devconnect) — early planning stage / concept.
 
-All existing project destinations and maturity descriptions are preserved.
+All project links and maturity labels are preserved.
+
+## Deployment
+This is a static site. Deploy the repository root to Vercel with no build command and no output directory.
