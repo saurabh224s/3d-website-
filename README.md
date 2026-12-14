@@ -1,16 +1,14 @@
-# Saurabh Ingale — Motion Objects
+# Saurabh Ingale — Digital Playground
 
-Build 8 is an immersive motion-led portfolio: a dark digital gallery with animated CSS 3D sculpture, orbital rings, moving project imagery, hover zoom, floating object studies and scroll reveals.
+Build 9 is a motion-led portfolio refresh inspired by the bold, immersive opening and art-directed motion of contemporary creative-tech sites. It is an original implementation, not a copy of the reference.
 
-**Live:** https://saurabh-portfolio-beta-eight.vercel.app/
-**Repository:** https://github.com/saurabh224s/3d-website-
-
-## Features
-- Responsive portfolio with five linked projects
-- Animated CSS 3D abstract sculpture and orbiting geometry
-- Moving photographic project panels with hover zoom and animated object overlays
-- Scroll reveals, responsive navigation and reduced-motion accessibility support
-- Static HTML, CSS and JavaScript; no build step or API keys
+## Highlights
+- Full-screen typographic hero with an interactive, rotating glass-like 3D object
+- Animated ambient gradient background, drifting grid and canvas particle field
+- Pointer-responsive 3D object, orbiting geometry and floating forms
+- Moving project photography, animated overlays and hover zoom
+- Motion ticker, scroll reveals, mobile navigation and reduced-motion support
+- Responsive, static HTML/CSS/JS with no build step
 
 ## Run locally
 `python -m http.server 8000` then open http://localhost:8000.
@@ -20,6 +18,6 @@ Build 8 is an immersive motion-led portfolio: a dark digital gallery with animat
 - [HELPDESK.AI](https://github.com/saurabh224s/HELPDESK.AI) · [application](https://helpdeskaiv1.vercel.app/)
 - [SearchBrief AI](https://github.com/saurabh224s/searchbrief-ai)
 - [AgentOrchestration](https://github.com/saurabh224s/AgentOrchestration)
-- [DevConnect](https://github.com/saurabh224s/devconnect) — early planning stage; presented as a concept, not a finished product.
+- [DevConnect](https://github.com/saurabh224s/devconnect) — early planning stage / concept.
 
-Project descriptions and maturity labels are preserved without inventing employment history or product status.
+All project links and maturity descriptions are preserved.
