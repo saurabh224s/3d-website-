@@ -1,43 +1,103 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#27262c"><meta name="description" content="The AI Toolshelf — a living 3D bookshelf powered by Google Sheets.">
-<title>The AI Toolshelf</title>
-<link rel="stylesheet" href="./styles.css">
-<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.165.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.165.0/examples/jsm/"}}</script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#070914">
+  <meta name="description" content="Saurabh Pramod Ingale — software developer building thoughtful AI products, agent systems and web experiences.">
+  <meta property="og:title" content="Saurabh Ingale — Developer Portfolio">
+  <meta property="og:description" content="Building intelligent systems and experiences for the next frontier.">
+  <meta property="og:type" content="website">
+  <title>Saurabh Ingale — Developer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+  <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.165.0/build/three.module.js"}}</script>
+  <script type="module" src="./src/portfolio.js"></script>
 </head>
 <body>
-<div id="app">
-  <div id="loading"><div class="loader-book"></div><span>Building the shelf…</span></div>
-  <canvas id="scene" aria-label="Interactive 3D bookshelf"></canvas>
-  <div class="grain"></div>
-  <header class="top">
-    <div><p class="eyebrow">LIVING EDITION</p><h1 id="shelf-name">The AI Toolshelf</h1><p id="subtitle">A shelf of AI tools worth knowing</p></div>
-    <div class="status">
-      <div><div id="edition">EDITION 01</div><div id="colour-name">Haze</div></div>
-      <div class="sync"><i id="sync-dot"></i><span id="sync-text">Syncing…</span></div>
-      <button id="mute" aria-label="Mute sound">◼</button><input id="volume" type="range" min="0" max="1" step=".01" value=".35" aria-label="Volume">
-    </div>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="space-noise" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Saurabh Ingale home"><span class="brand-mark">S<span>.</span></span><span>SAURABH INGale</span></a>
+    <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
+    <nav class="nav" id="nav" aria-label="Main navigation">
+      <a href="#about">About</a><a href="#experience">Journey</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a class="nav-contact" href="#contact">Let's talk <span>↗</span></a>
+    </nav>
   </header>
-  <main>
-    <section class="selection">
-      <div class="counter" id="counter">01 / 08</div><h2 id="title">Loading…</h2><p id="subheading"></p>
+
+  <main id="main">
+    <section class="hero section-shell" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> AVAILABLE FOR WHAT'S NEXT</p>
+        <h1>Building the<br><span class="gradient-text">next frontier.</span></h1>
+        <p class="hero-lede">Hey, I'm <strong>Saurabh Ingale</strong> — a developer exploring the intersection of AI, intelligent agents and beautifully engineered software.</p>
+        <div class="hero-actions"><a class="button button-primary" href="#projects">Explore my work <span>↘</span></a><a class="text-link" href="https://github.com/saurabh224s" target="_blank" rel="noopener noreferrer">GitHub profile <span>↗</span></a></div>
+        <div class="hero-meta"><span><i></i> SOFTWARE DEVELOPER</span><span>INDEPENDENT BUILDER · OPEN SOURCE</span></div>
+      </div>
+      <div class="hero-visual" aria-label="Animated 3D orbital planet illustration">
+        <canvas id="space-scene" aria-hidden="true"></canvas>
+        <div class="orbit-label orbit-label-top">EXPLORING IDEAS <b>✳</b></div>
+        <div class="orbit-label orbit-label-bottom"><span>AI</span> / SYSTEMS / WEB</div>
+        <div class="planet-caption"><span class="caption-line"></span><span>FIG. 01 — THE POSSIBILITY ENGINE</span></div>
+      </div>
+      <a class="scroll-cue" href="#about"><span class="scroll-line"></span> SCROLL TO EXPLORE</a>
+      <div class="hero-index">01 <span>/</span> 05</div>
     </section>
-    <button id="open-btn" class="open-btn">( OPEN )</button>
-    <div class="controls"><div id="markers" class="markers"></div><span>WHEEL · ARROWS · SELECT</span></div>
+
+    <section class="intro section-shell section-pad" id="about">
+      <div class="section-kicker"><span>01 / ABOUT</span><span class="kicker-rule"></span><span>THE HUMAN BEHIND THE CODE</span></div>
+      <div class="intro-grid">
+        <h2 class="section-heading">Curiosity is<br>my <span class="serif-accent">operating system.</span></h2>
+        <div class="intro-copy"><p class="large-copy">I like turning ambitious ideas into useful, working software — especially where AI, automation and thoughtful product engineering meet.</p><p>My work spans agent orchestration, AI-powered research, developer tools and full-stack applications. I enjoy understanding a system from the architecture down to the smallest interaction, then making the whole thing feel clear and intentional.</p><a class="inline-link" href="https://github.com/saurabh224s" target="_blank" rel="noopener noreferrer">A little more about my work <span>↗</span></a></div>
+      </div>
+      <div class="about-stats"><div><strong>AI</strong><span>INTELLIGENT WORKFLOWS</span></div><div><strong>∞</strong><span>IDEAS TO EXPLORE</span></div><div><strong>BUILD</strong><span>LEARN · ITERATE · SHIP</span></div></div>
+    </section>
+
+    <section class="journey section-shell section-pad" id="experience">
+      <div class="section-kicker"><span>02 / JOURNEY</span><span class="kicker-rule"></span><span>HOW I LIKE TO BUILD</span></div>
+      <div class="journey-head"><h2 class="section-heading">A practice in<br><span class="serif-accent">making things real.</span></h2><p class="section-note">A project-led path through experimentation, systems thinking and shipping software.</p></div>
+      <div class="timeline">
+        <article class="timeline-item"><span class="timeline-year">NOW / ONGOING</span><div><h3>Independent software development</h3><p>Building and iterating on AI products, developer experiences and practical tools. Exploring how autonomous agents can make complex workflows feel simpler.</p><div class="tag-row"><span>Product engineering</span><span>AI systems</span><span>Full stack</span></div></div><span class="timeline-marker"></span></article>
+        <article class="timeline-item"><span class="timeline-year">PROJECT WORK</span><div><h3>AI, automation & orchestration</h3><p>Working across agent orchestration, AI-assisted research, intelligent support workflows and developer productivity — from early architecture through implementation.</p><div class="tag-row"><span>Agent workflows</span><span>LLM integration</span><span>Automation</span></div></div><span class="timeline-marker"></span></article>
+        <article class="timeline-item"><span class="timeline-year">ALWAYS LEARNING</span><div><h3>Open-source & continuous learning</h3><p>Learning in public, studying new tools and contributing to a growing body of experiments. I value clear documentation, honest status and maintainable code.</p><div class="tag-row"><span>Open source</span><span>Research</span><span>Iteration</span></div></div><span class="timeline-marker"></span></article>
+      </div>
+    </section>
+
+    <section class="skills section-shell section-pad" id="skills">
+      <div class="section-kicker"><span>03 / TOOLKIT</span><span class="kicker-rule"></span><span>TOOLS OF THE TRADE</span></div>
+      <div class="skills-head"><h2 class="section-heading">A toolkit for<br><span class="serif-accent">the unknown.</span></h2><p class="section-note">Technologies reflected in my public project work and current areas of exploration.</p></div>
+      <div class="skill-groups">
+        <article class="skill-card"><span class="skill-number">01</span><div class="skill-icon">⌘</div><h3>Languages & web</h3><p>Building the interfaces and foundations that bring ideas to life.</p><div class="skill-chips"><span>Python</span><span>JavaScript</span><span>TypeScript</span><span>HTML / CSS</span></div></article>
+        <article class="skill-card"><span class="skill-number">02</span><div class="skill-icon">✳</div><h3>AI & intelligence</h3><p>Connecting models, tools and context into useful workflows.</p><div class="skill-chips"><span>LLM APIs</span><span>Claude</span><span>AI agents</span><span>Prompt design</span><span>SerpApi</span></div></article>
+        <article class="skill-card"><span class="skill-number">03</span><div class="skill-icon">◈</div><h3>Backend & systems</h3><p>Designing reliable services, integrations and developer tooling.</p><div class="skill-chips"><span>Flask</span><span>REST APIs</span><span>Docker</span><span>Supabase</span><span>Git</span></div></article>
+      </div>
+      <div class="skills-foot"><span>ALWAYS ADDING TO THE TOOLBOX</span><span>BUILT THROUGH REAL PROJECTS <b>↗</b></span></div>
+    </section>
+
+    <section class="projects section-shell section-pad" id="projects">
+      <div class="section-kicker"><span>04 / SELECTED WORK</span><span class="kicker-rule"></span><span>THINGS I'VE BEEN BUILDING</span></div>
+      <div class="projects-head"><h2 class="section-heading">Signals from<br><span class="serif-accent">the workshop.</span></h2><p class="section-note">A selection of real repositories. Project status and links point back to their source of truth.</p></div>
+      <div class="project-grid">
+        <article class="project-card project-featured"><div class="project-art art-space"><span class="art-orbit orbit-one"></span><span class="art-orbit orbit-two"></span><span class="art-core">S</span><span class="art-stamp">01 / OPEN SOURCE</span></div><div class="project-info"><div class="project-topline"><span>AI DEVELOPER WORKSPACE</span><span>01</span></div><h3>SpaceApp</h3><p>A self-hosted workspace for persistent rooms of AI coding CLIs, copilots, browsers and tools — designed to keep work moving beyond a single terminal.</p><div class="project-tags"><span>AI agents</span><span>Docker</span><span>Developer tools</span></div><div class="project-links"><a href="https://spaceapp.dev/spaceappmock/" target="_blank" rel="noopener noreferrer">Live demo ↗</a><a href="https://github.com/saurabh224s/spaceapp" target="_blank" rel="noopener noreferrer">Source code ↗</a></div></div></article>
+        <article class="project-card"><div class="project-art art-help"><span class="help-grid"></span><span class="help-cross">✳</span><span class="art-stamp">02 / AI AUTOMATION</span></div><div class="project-info"><div class="project-topline"><span>INTELLIGENT SUPPORT</span><span>02</span></div><h3>HELPDESK.AI</h3><p>An AI-powered service orchestrator focused on ticket triage, categorization and assisted resolution workflows.</p><div class="project-tags"><span>AI</span><span>Automation</span><span>Support systems</span></div><div class="project-links"><a href="https://helpdeskaiv1.vercel.app/" target="_blank" rel="noopener noreferrer">Live application ↗</a><a href="https://github.com/saurabh224s/HELPDESK.AI" target="_blank" rel="noopener noreferrer">Source code ↗</a></div></div></article>
+        <article class="project-card"><div class="project-art art-search"><span class="search-sun"></span><span class="search-radar"></span><span class="art-stamp">03 / AI RESEARCH</span></div><div class="project-info"><div class="project-topline"><span>RESEARCH ASSISTANT</span><span>03</span></div><h3>SearchBrief AI</h3><p>Turns live search results into structured research briefs with key takeaways, facts, sources and follow-up questions.</p><div class="project-tags"><span>Python</span><span>Flask</span><span>Claude</span><span>SerpApi</span></div><div class="project-links"><a href="https://github.com/saurabh224s/searchbrief-ai" target="_blank" rel="noopener noreferrer">Explore repository ↗</a></div></div></article>
+        <article class="project-card"><div class="project-art art-orchestrate"><span class="node n1"></span><span class="node n2"></span><span class="node n3"></span><span class="node n4"></span><span class="node-lines"></span><span class="art-stamp">04 / SYSTEMS</span></div><div class="project-info"><div class="project-topline"><span>AGENT INFRASTRUCTURE</span><span>04</span></div><h3>AgentOrchestration</h3><p>An enterprise-oriented framework for coordinating autonomous agents, task scheduling, lifecycle management and verifiable execution.</p><div class="project-tags"><span>Agent systems</span><span>Orchestration</span><span>SDKs</span></div><div class="project-links"><a href="https://github.com/saurabh224s/AgentOrchestration" target="_blank" rel="noopener noreferrer">Explore repository ↗</a></div></div></article>
+        <article class="project-card"><div class="project-art art-connect"><span class="connect-ring"></span><span class="connect-dot"></span><span class="art-stamp">05 / IN PROGRESS</span></div><div class="project-info"><div class="project-topline"><span>DEVELOPER COMMUNITY</span><span>05</span></div><h3>DevConnect</h3><p>A proposed AI-assisted networking platform for developer profiles, project discovery, technical writing and explainable collaborator matching. Early planning stage.</p><div class="project-tags"><span>Next.js</span><span>TypeScript</span><span>Supabase</span></div><div class="project-links"><a href="https://github.com/saurabh224s/devconnect" target="_blank" rel="noopener noreferrer">Explore repository ↗</a></div></div></article>
+      </div>
+      <a class="all-projects" href="https://github.com/saurabh224s?tab=repositories" target="_blank" rel="noopener noreferrer"><span>MORE EXPERIMENTS ON GITHUB</span><span>VIEW ALL REPOSITORIES ↗</span></a>
+    </section>
+
+    <section class="contact section-shell section-pad" id="contact">
+      <div class="contact-orb" aria-hidden="true"></div>
+      <div class="section-kicker"><span>05 / CONTACT</span><span class="kicker-rule"></span><span>THE NEXT CHAPTER STARTS HERE</span></div>
+      <p class="eyebrow contact-eyebrow">HAVE A GOOD IDEA?</p>
+      <h2>Let's make<br><span class="gradient-text">it orbit.</span></h2>
+      <p class="contact-copy">Interested in building something useful, exploring an idea or collaborating on an interesting problem? I'd be glad to connect.</p>
+      <div class="contact-actions"><a class="button button-primary" href="https://github.com/saurabh224s" target="_blank" rel="noopener noreferrer">Connect on GitHub <span>↗</span></a><a class="text-link" href="https://github.com/saurabh224s?tab=repositories" target="_blank" rel="noopener noreferrer">Explore my repositories</a></div>
+      <footer class="footer"><a class="brand" href="#home"><span class="brand-mark">S<span>.</span></span><span>SAURABH INGALE</span></a><span>DESIGNED TO KEEP EXPLORING <b>✳</b></span><span>© <span id="year"></span> SAURABH INGALE</span></footer>
+    </section>
   </main>
-  <aside id="panel" class="panel" aria-hidden="true">
-    <button id="close" class="close" aria-label="Close book">×</button>
-    <div class="panel-inner">
-      <p class="eyebrow" id="panel-volume">VOLUME 01 · HAZE</p><h2 id="panel-title"></h2><p class="italic" id="panel-subheading"></p><p id="description"></p>
-      <a id="book-link" class="pill" target="_blank" rel="noopener noreferrer"></a>
-      <div class="panel-actions"><button id="pages-prev">←</button><span id="page-label">COVER</span><button id="pages-next">→</button><button id="reset">RESET VIEW</button></div>
-    </div>
-  </aside>
-  <div id="toast" role="status" aria-live="polite"></div>
-  <div id="live" class="sr-only" aria-live="polite"></div>
-  <section id="fallback" class="fallback" hidden><div class="fallback-head"><h2>The shelf is available as a grid</h2><p>WebGL is unavailable on this device.</p></div><div id="fallback-grid"></div></section>
-</div>
-<script type="module" src="./src/main.js"></script>
-</body></html>
+</body>
+</html>
