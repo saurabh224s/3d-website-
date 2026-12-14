@@ -1,14 +1,14 @@
-# Saurabh Ingale — Developer Portfolio
+# Saurabh Ingale — Independent Systems Studio
 
-Build 4 is a creative-computing field journal: warm paper tones, cobalt-blue typography, signal-orange details, graph-paper texture and tactile framed project panels. The portfolio presents five real projects with clear links and honest maturity labels.
+Build 5 is a high-contrast redline studio portfolio: paper-white canvas, black structural type, signal-red accents, acid-lime highlights, hard-edged project panels and a technical grid. It presents five real projects with direct links and clear maturity labels.
 
 **Live:** https://saurabh-portfolio-beta-eight.vercel.app/
 **Repository:** https://github.com/saurabh224s/3d-website-
 
 ## Features
 - Responsive layout and accessible mobile navigation
-- Distinct visual art for five project showcases
-- Lightweight scroll reveals and moving capability ticker
+- Five custom CSS project illustrations
+- Lightweight scroll reveals and capability ticker
 - Reduced-motion support and keyboard-friendly navigation
 - Static HTML, CSS and JavaScript; no build step or API keys
 
