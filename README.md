@@ -1,13 +1,14 @@
-# Saurabh Ingale — Kinetic
+# Saurabh Ingale — 3D Motion Lab
 
-Build 10 is a bright, kinetic editorial portfolio: warm paper tones, oversized display type, electric orange and blue accents, animated geometry and a pointer-responsive 3D centerpiece.
+Build 8 brings the portfolio into a kinetic 3D studio: a realtime, pointer-responsive procedural sculpture, orbiting metallic geometry, animated image treatments and scroll-led reveals.
 
 ## Highlights
-- Full-height editorial hero with interactive 3D-inspired sculptural object
-- Animated rings, morphing forms, ambient grid and canvas particle field
-- Image-led project panels with animated overlays and hover zoom
-- Scroll reveals, marquee, responsive navigation and reduced-motion support
-- Responsive static HTML/CSS/JS with no build step
+- Realtime Three.js 3D torus-knot sculpture with metallic materials, lighting and orbiting geometry
+- Pointer-responsive rotation, floating motion and animated orbital rings
+- Image-led project panels with gentle motion, hover zoom and a moving light sweep
+- Canvas particle field, scroll reveals, marquee and responsive navigation
+- Reduced-motion accessibility and CSS fallback if WebGL is unavailable
+- Static HTML/CSS/JS; Three.js is loaded from a CDN
 
 ## Run locally
 `python -m http.server 8000` then open http://localhost:8000.
