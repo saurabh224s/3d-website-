@@ -1,16 +1,16 @@
 # Saurabh Ingale — Developer Portfolio
 
-A bold creative-tech portfolio built as a fast, static site. The visual system uses charcoal, electric orange and acid-lime accents, oversized display type, custom CSS project art and lightweight motion.
+Build 4 is a creative-computing field journal: warm paper tones, cobalt-blue typography, signal-orange details, graph-paper texture and tactile framed project panels. The portfolio presents five real projects with clear links and honest maturity labels.
 
 **Live:** https://saurabh-portfolio-beta-eight.vercel.app/
 **Repository:** https://github.com/saurabh224s/3d-website-
 
 ## Features
-- Responsive layout and mobile navigation
-- Custom visual treatments for five real project repositories
-- Scroll reveals and animated capability ticker
+- Responsive layout and accessible mobile navigation
+- Distinct visual art for five project showcases
+- Lightweight scroll reveals and moving capability ticker
 - Reduced-motion support and keyboard-friendly navigation
-- No framework, build step, API key or package installation required
+- Static HTML, CSS and JavaScript; no build step or API keys
 
 ## Run locally
 `python -m http.server 8000` then open http://localhost:8000.
