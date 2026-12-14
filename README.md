@@ -1,14 +1,15 @@
-# Saurabh Ingale — 3D Motion Lab
+# Saurabh Ingale — Good Things Studio
 
-Build 8 brings the portfolio into a kinetic 3D studio: a realtime, pointer-responsive procedural sculpture, orbiting metallic geometry, animated image treatments and scroll-led reveals.
+Build 9 is a warm, human, playful creative-developer portfolio inspired by expressive personal sites and short-form design showcases: oversized type, soft colour, candid collaborative photography, tactile cards and lively micro-interactions.
 
 ## Highlights
-- Realtime Three.js 3D torus-knot sculpture with metallic materials, lighting and orbiting geometry
-- Pointer-responsive rotation, floating motion and animated orbital rings
-- Image-led project panels with gentle motion, hover zoom and a moving light sweep
-- Canvas particle field, scroll reveals, marquee and responsive navigation
-- Reduced-motion accessibility and CSS fallback if WebGL is unavailable
-- Static HTML/CSS/JS; Three.js is loaded from a CDN
+- Warm pink, lavender, peach and garden-green art direction
+- Human-centered photographic hero with layered animated imagery
+- Interactive 3D sculpture, orbiting geometry and pointer response
+- Project cards with moving images, hover tilt and light-sweep transitions
+- Scroll reveals, marquee, custom cursor bloom and responsive navigation
+- Reduced-motion accessibility and fallback artwork
+- Static HTML/CSS/JS; Three.js loaded from CDN
 
 ## Run locally
 `python -m http.server 8000` then open http://localhost:8000.
@@ -20,4 +21,4 @@ Build 8 brings the portfolio into a kinetic 3D studio: a realtime, pointer-respo
 - [AgentOrchestration](https://github.com/saurabh224s/AgentOrchestration)
 - [DevConnect](https://github.com/saurabh224s/devconnect) — early planning stage / concept.
 
-All project destinations and maturity descriptions are preserved.
+All existing project destinations and maturity descriptions are preserved.
