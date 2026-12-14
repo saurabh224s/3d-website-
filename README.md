@@ -1,14 +1,13 @@
-# Saurabh Ingale — Good Things Studio
+# Saurabh Ingale — Wavelength
 
-Build 9 is a warm, human, playful creative-developer portfolio inspired by expressive personal sites and short-form design showcases: oversized type, soft colour, candid collaborative photography, tactile cards and lively micro-interactions.
+Build 10 is a cinematic digital-lab portfolio: a midnight interface, ultraviolet and icy-cyan light, signal-green highlights, technical framing and expressive typography.
 
 ## Highlights
-- Warm pink, lavender, peach and garden-green art direction
-- Human-centered photographic hero with layered animated imagery
-- Interactive 3D sculpture, orbiting geometry and pointer response
-- Project cards with moving images, hover tilt and light-sweep transitions
-- Scroll reveals, marquee, custom cursor bloom and responsive navigation
-- Reduced-motion accessibility and fallback artwork
+- Deep midnight palette with ultraviolet, cyan and signal-green accents
+- Layered hero photography and interactive procedural Three.js sculpture
+- Technical instrument-style framing, live signal readout and kinetic project panels
+- Moving project imagery, hover light-sweeps, pointer response and scroll reveals
+- Responsive navigation and reduced-motion fallbacks
 - Static HTML/CSS/JS; Three.js loaded from CDN
 
 ## Run locally
