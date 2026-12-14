@@ -98,7 +98,7 @@ function createSpaceScene() {
   let running = false;
   const render = () => {
     if (!running) return;
-    animationId = window.requestAnimationFrame(render);
+    if (!reducedMotion) animationId = window.requestAnimationFrame(render);
     frame += 1;
     if (!reducedMotion) {
       planet.rotation.y += 0.0018;
