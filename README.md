@@ -3,7 +3,7 @@
 Build 11 recreates the visual language and interaction patterns of the supplied haoqi.design reference while retaining Saurabh's identity, original project descriptions and destination links.
 
 ## Reference study
-The reference was reviewed through its published page, project links, and third-party design captures. The recreation follows the documented composition: a pale blue grid hero with glossy 3D-style lettering and small telemetry, concise systems-minded introduction, asymmetric project artwork, a dark radial statement section, and a pastel closing invitation. The live reference is heavily client-rendered, so exact source styles and original proprietary assets were not available to copy.
+The reference was reviewed through its published page, project links, and third-party design captures. The recreation follows the documented composition: a pale blue grid hero with glossy 3D-style lettering and small telemetry, concise systems-minded introduction, asymmetric project artwork, a dark radial statement section, and a pastel closing invitation. The live reference is heavily client-rendered, so exact source styles and original proprietary assets were not available to copy. The implementation uses Saurabh's own content and custom CSS-built artwork rather than copying the reference owner's identity or project imagery.
 
 ## Features
 - Responsive three-column hero metadata, grid/crosshair system, glass-style 3D wordmark and animated stickers
